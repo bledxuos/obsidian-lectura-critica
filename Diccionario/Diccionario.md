@@ -1,0 +1,25 @@
+- ==Prejuicio==: Es una ==opinión o juicio previo== (literalmente) que hacemos antes de conocer a la persona o el dato; este tipo de prejuicios suelen ser negativos.
+- ==Avezado==: Persona ==experimentada== en algo.
+- ==Pericia==: ==Sabiduría, experiencia o habilidad== en un arte o actividad.
+- ==Insufla==: ==Introducir== un objeto (aparatos o un gas) dentro de alguna parte del cuerpo. También puede ser ==inculcar== sentimientos o cosas intangibles en otras personas.
+- ==Holística==: Es una ==visión global== sobre algo (como un fenómeno, un concepto o un sistema), donde sus partes están todas ==conectadas íntimamente entre sí== (como un equipo).
+- ==Juerga==: Hacer algo un poco extremo o divertido, como una ==diversión bulliciosa==.
+- ==Lacónica==: Algo ==breve, conciso y directo==.
+- ==Diatriba==: Es un ==discurso, escrito o debate exaltado== en contra de algo.
+- Fatuidad: 
+- Diáspora: 
+- Casquivana: 
+- Saudade: 
+- Heurística:
+- Inexorable:
+- Magnánimo:
+- Aducción:
+- Axiología:
+- Argüir: Es presentar una evidencia, prueba, razones o argumentos para poder sostener una afirmación o tesis con el fin de demostrar al espectador la validez de la idea. Para la lógica y retorica es darle coherencia y cohesión a las premisas para que se puedan conectar con las conclusiones.
+- Pueril: 
+- Polisíndeton: 
+
+
+
+
+---
