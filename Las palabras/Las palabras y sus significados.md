@@ -58,4 +58,5 @@ De las figuras retoricas tenemos aproximadamente 25 o mas:
 	Solo se que nada se.
 11. Oxímoron: Pone dos palabras contradictorias juntas.
 12. Polisíndeton: Es la repetición de conjunciones o nexos dentro de una frase, con el fin de agregarle mas fuerza al mensaje.
-13.  
+13.  Asíndeton: Es lo contrario al polisíndeton, acá no se usan nexos o palabras conectoras.
+14. 
