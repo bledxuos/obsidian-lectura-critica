@@ -56,4 +56,4 @@ De las figuras retoricas tenemos aproximadamente 25 o mas:
 	Mi mano me mima (se repite la m).
 10. Paradoja: Es establecer contradiciones dentro de las preguntas con el fin de invitar al lector a pensar o reflexionar.
 	Solo se que nada se.
-11. Oximoron: P
+11. Oximoron: Pone dos palabras contradicto
