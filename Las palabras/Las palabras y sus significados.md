@@ -54,6 +54,6 @@ De las figuras retoricas tenemos aproximadamente 25 o mas:
 	 Vi las ventanas oscuras de aquella noche...
 9. Aliteración: Es la repetición de sonidos o fonemas.
 	Mi mano me mima (se repite la m).
-10. Paradoja: Es establecer contradiciones dentro de las preguntas con el fin de invitar al lector a pensar o reflexionar. Osea es poner dos ideas a contradecirse para que el lector refle
+10. Paradoja: Es establecer contradiciones dentro de las preguntas con el fin de invitar al lector a pensar o reflexionar. Osea es poner dos ideas a contradecirse para que el lector reflexione.
 	Solo se que nada se.
 11. Oximoron: Pone dos palabras contradictorias juntas
