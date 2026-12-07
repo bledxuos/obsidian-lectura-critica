@@ -48,7 +48,7 @@ De las figuras retoricas tenemos aproximadamente 25 o mas:
 	Tu confuso amor.
 6. Anáfora: Es la **repetición de una palabra o conjunto** de palabras al comienzo de varias frases o versos consecutivos, permitiendo reforzar la idea principal y generando ritmos e armonía en el texto: 
 	Te ame a pesar de que fumabas, te ame a pesar de la distancia, te ame a pesar de que ya tenias a alguien mas, pero, mi corazón ya no puede seguir amándote mas, adiós mi bella flor de loto blanca.
-7. Analogía: Prácticamente es hacer relaciones comparativas entre 2 temas con sus respectivas similitudes, ósea A es a B, como C es  a D, donde en ambas comparativas hay cierta similitud:
+7. Analogía: Prácticamente es hacer **relaciones comparativas entre 2 temas con sus respectivas similitudes**, ósea A es a B, como C es  a D, donde en ambas comparativas hay cierta similitud:
 	El lápiz es al papel como el pincel es al lienzo. (tanto el lápiz como el pincel pintan).
 8. Sinécdoque: Se refiere a un conjunto nombrando un todo o una parte:
 	 Vi las ventanas oscuras de aquella noche...
