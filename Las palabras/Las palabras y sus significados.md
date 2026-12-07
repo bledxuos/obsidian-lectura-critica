@@ -42,7 +42,7 @@ De las figuras retoricas tenemos aproximadamente 25 o mas:
 	Las lagrimas se asentaban en mi pómulos mientras la luz tenue de la noche se acentuaba en mi mirada...
 3. Hipérbole: Literalmente es **extrapolar las cosas a los limites**, engrandeciendo lo que se dice o disminuyéndolo de manera desproporcionada, intensificando la idea, emoción, genera un impacto mas grande y atrae la atención del lector u oyente: 
 	Mientras vi como te ibas, en mi corazón sentí un dolor como si miles de hormigas rojas me estuvieran picando...
-4. Prosopopeya: Es humanizar una entidad con el fin de crear una cercanía emocional con lo descrito, haciendo que sea más vívido y humano la entidad inanimada: 
+4. Prosopopeya: Es **humanizar una entidad** con el fin de crear una cercanía emocional con lo descrito, haciendo que sea más vívido y humano la entidad inanimada: 
 	Y le hable a la luna sobre ti, cada noche me escuchaba, cada noche le pedía que te cuidara.
 5. Epíteto: Es usar un adjetivo para destacar una cualidad única o evidente del sustantivo: 
 	Tu confuso amor.
