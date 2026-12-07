@@ -57,4 +57,5 @@ De las figuras retoricas tenemos aproximadamente 25 o mas:
 10. Paradoja: Es establecer contradiciones dentro de las preguntas con el fin de invitar al lector a pensar o reflexionar. Ósea es poner dos ideas a contradecirse para que el lector reflexione.
 	Solo se que nada se.
 11. Oxímoron: Pone dos palabras contradictorias juntas.
-12. Polisíndeton: 
+12. Polisíndeton: Es la repetición de conjunciones o nexos dentro de una frase, con el f
+13. 
