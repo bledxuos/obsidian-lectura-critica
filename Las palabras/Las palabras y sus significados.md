@@ -44,7 +44,7 @@ De las figuras retoricas tenemos aproximadamente 25 o mas:
 	Mientras vi como te ibas, en mi corazón sentí un dolor como si miles de hormigas rojas me estuvieran picando...
 4. Prosopopeya: Es **humanizar una entidad** con el fin de crear una cercanía emocional con lo descrito, haciendo que sea más vívido y humano la entidad inanimada: 
 	Y le hable a la luna sobre ti, cada noche me escuchaba, cada noche le pedía que te cuidara.
-5. Epíteto: Es usar un adjetivo para destacar una cualidad única o evidente del sustantivo: 
+5. Epíteto: Es **usar un adjetivo para destacar una cualidad** única o evidente del sustantivo: 
 	Tu confuso amor.
 6. Anáfora: Es la repetición de una palabra o conjunto de palabras al comienzo de varias frases o versos consecutivos, permitiendo reforzar la idea principal y generando ritmos e armonía en el texto: 
 	Te ame a pesar de que fumabas, te ame a pesar de la distancia, te ame a pesar de que ya tenias a alguien mas, pero, mi corazón ya no puede seguir amándote mas, adiós mi bella flor de loto blanca.
