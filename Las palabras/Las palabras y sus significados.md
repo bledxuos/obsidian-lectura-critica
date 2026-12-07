@@ -46,7 +46,7 @@ De las figuras retoricas tenemos aproximadamente 25 o mas:
 	Y le hable a la luna sobre ti, cada noche me escuchaba, cada noche le pedía que te cuidara.
 5. Epíteto: Es **usar un adjetivo para destacar una cualidad** única o evidente del sustantivo: 
 	Tu confuso amor.
-6. Anáfora: Es la repetición de una palabra o conjunto de palabras al comienzo de varias frases o versos consecutivos, permitiendo reforzar la idea principal y generando ritmos e armonía en el texto: 
+6. Anáfora: Es la **repetición de una palabra o conjunto** de palabras al comienzo de varias frases o versos consecutivos, permitiendo reforzar la idea principal y generando ritmos e armonía en el texto: 
 	Te ame a pesar de que fumabas, te ame a pesar de la distancia, te ame a pesar de que ya tenias a alguien mas, pero, mi corazón ya no puede seguir amándote mas, adiós mi bella flor de loto blanca.
 7. Analogía: Prácticamente es hacer relaciones comparativas entre 2 temas con sus respectivas similitudes, ósea A es a B, como C es  a D, donde en ambas comparativas hay cierta similitud:
 	El lápiz es al papel como el pincel es al lienzo. (tanto el lápiz como el pincel pintan).
