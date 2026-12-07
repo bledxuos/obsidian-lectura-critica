@@ -36,7 +36,7 @@ Esta estudia la segunda dimensión del significado, analizando ==cómo se usa el
 ## Figuras Retoricas 
 Consiste en cambiar la forma en la que el autor presenta sus intenciones, mostrándola de una forma mas creatividad pero manteniendo su mismo significado, es decir, sirve para embellecer la forma en la que dices las cosas *cambiando su presentación, pero manteniendo su intención*.
 De las figuras retoricas tenemos aproximadamente 25 o mas:
-1. Metáfora: Es sustituir una entidad por otra, manteniendo el mismo sentido a pesar de que ambas sustancias no son lo mismo y tampoco se usan nexos comparativos (como, parece, igual que, etc.). Un ejemplo es: 
+1. Metáfora: Es **sustituir una entidad por otra, manteniendo el mismo sentido** a pesar de que ambas sustancias no son lo mismo y tampoco se usan nexos comparativos (como, parece, igual que, etc.). Un ejemplo es: 
 	Con sus ojos que son un cosmos....
 2. Hipérbaton: Consiste en la *alteración del orden usual de las palabras de una oración con el fin de resaltar elementos* peculiares o conseguir una expresión mas artística. Esto permite darle una musicalidad, elegancia y complejidad al texto, que a su vez, permite enfatizar en elementos específicos:
 	Las lagrimas se asentaban en mi pómulos mientras la luz tenue de la noche se acentuaba en mi mirada...
