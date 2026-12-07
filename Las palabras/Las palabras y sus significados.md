@@ -60,6 +60,6 @@ De las figuras retoricas tenemos aproximadamente 25 o mas:
 12. Polisíndeton: Es la **repetición de conjunciones o nexos dentro de una frase**, con el fin de agregarle mas fuerza al mensaje.
 13.  Asíndeton: Es lo contrario al polisíndeton, acá **no se usan nexos o palabras conectoras**.
 14. Sinestesia: Se le añade un sentimiento o sabor a la entidad usada. Ósea, es como **añadirle un sentido que no le corresponde a la frase**.
-15. Pleonasmo: Es poner palabras redundantes en las oraciones, tipo poner palabras que ya sobran pero no sirven realmente.
+15. Pleonasmo: Es **poner palabras redundantes** en las oraciones, tipo poner palabras que ya sobran pero no sirven realmente.
 16. Metonimia: Establece una relación de cercanía entre un grupo o entidad con una comunidad y objetivo.
 17. Sinécdoque: Es incluir una parte de una comunidad para nombrar todo, es como cuando se elige a un personero o representante. O en otras palabras es una parte del todo.
