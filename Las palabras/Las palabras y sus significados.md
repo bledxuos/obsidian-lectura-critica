@@ -52,6 +52,6 @@ De las figuras retoricas tenemos aproximadamente 25 o mas:
 	El lápiz es al papel como el pincel es al lienzo. (tanto el lápiz como el pincel pintan).
 8. Sinécdoque: Se refiere a un **conjunto nombrando un todo o una parte**:
 	 Vi las ventanas oscuras de aquella noche...
-9. Aliteración: Es la repetición de sonidos.
+9. Aliteración: Es la repetición de sonidos o fonemas.
 	Mi mano me mima (se repite la m).
 10. Paradoja:
