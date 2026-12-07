@@ -18,6 +18,7 @@
 - Argüir: Es presentar una evidencia, prueba, razones o argumentos para poder sostener una afirmación o tesis con el fin de demostrar al espectador la validez de la idea. Para la lógica y retorica es darle coherencia y cohesión a las premisas para que se puedan conectar con las conclusiones.
 - Pueril: 
 - Polisíndeton: 
+- Azurar: 
 
 
 
