@@ -95,7 +95,7 @@ Si la proposición es ==bicondicional== (Si y solo si), solamente será ==verdad
 | F   | F   | F     | F     | V      | V       |
 
 ### Creador de las tablas
-El padre de estas tablas fue el filósofo *Ludwig Wittgenstein*, que las expuso en su obra "El Tractatus Logico-Philosophicus". Además de que también se reconoce al lógico estadounidense Charles Peirce como uno de los primeros en usarlas de forma rudimentaria en los finales del siglo XIX.
+El padre de estas tablas fue el filósofo *Ludwig Wittgenstein*, que las expuso en su obra "*El Tractatus Logico-Philosophicus*". Además de que también se reconoce al lógico estadounidense Charles Peirce como uno de los primeros en usarlas de forma rudimentaria en los finales del siglo XIX.
 
 ## Inferencia
 Es un proceso mental o lógico por el cual nosotros **llegamos a la conclusión a partir de la información previa** (ya conocida), como la de hechos, premisas, proposiciones o evidencias. Siendo este un *mecanismo vital del pensamiento*, porque nos permite deducir, inducir o <u>interpretar la información sin la necesidad de que esté explícitamente expresada</u> en el texto. 
