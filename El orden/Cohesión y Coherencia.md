@@ -7,8 +7,8 @@ Más profundamente, la cohesión es el nivel de vinculación que existe entre lo
 ### Referencias
 #### Anafóricas
 Consiste en omitir o cambiar ciertas palabras para evitar su repetición dentro de un texto: 
-	- Pude seguir para continuar con **lo nuestro**, pero **lo nuestro** nunca fue **nuestro**... ❎
-	- Quise seguir para continuar con **lo nuestro**, pero aquello que **buscaba contigo** <font color="#974806">no lo anhelabas</font>... 👍 
+- Pude seguir para continuar con **lo nuestro**, pero **lo nuestro** nunca fue **nuestro**... ❎
+- Quise seguir para continuar con **lo nuestro**, pero aquello que **buscaba contigo** <font color="#974806">no lo anhelabas</font>... 👍 
 Junto a las anáforas están las *elipsis* que se encargan de eliminar palabras que suelen ser redundantes, para que el lector rellene dicho espacio con su propia inferencia y contexto que proporcionan el escrito, dándole un <u>mayor ritmo y un ahorro en las palabras usadas</u>:
 	- **Todos estaban de acuerdo en que no debía ir,** **que era una gastadera de dinero, de tiempo** , pero aunque <font color="#c0504d">todos seguían resaltando lo malo, la perdida de dinero, de tiempo</font>, decidir ir, por ti. ❎
 	- **Todos estaban de acuerdo en que no debía ir**, que era una pérdida de dinero, de tiempo, <font color="#9bbb59">pero por más que opinaran</font>, decidí ir, por ti. 👍
