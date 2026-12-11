@@ -7,7 +7,7 @@ Más profundamente, la cohesión es el nivel de vinculación que existe entre lo
 ### Referencias
 #### Anafóricas
 Consiste en omitir o cambiar ciertas palabras para evitar su repetición dentro de un texto: 
-	- Pude seguir para continuar con lo nuestro, pero lo nuestro nunca fue nuestro... $$
+	- Pude seguir para continuar con lo nuestro, pero lo nuestro nunca fue nuestro... $\te$
 
 ### Tipos de conectores
 También llamados conjunciones o nexos, son palabras o frases que se usan para unir diferentes partes de un texto, como oraciones y párrafos, con la función principal de establecer una relación lógica entre las ideas, permitiendo una mayor facilidad para pasar de una a otra y la conexión entre ellas. Dejando un claro hilo conector de un párrafo a una oración, de una frase a una palabra, etc. Algunos de ellos son:
