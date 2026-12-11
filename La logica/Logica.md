@@ -87,7 +87,7 @@ Si la proposición es ==bicondicional== (Si y solo si), solamente será ==verdad
 | F   | F   | V       |
 ¿Cómo quedaría la tabla entonces con los conectores vistos?
 
-| S   | P   | S ^ P | S v P | S $\rightarrow$ P | S <-> P |
+| S   | P   | S ^ P | S v P | S $\rightarrow$ P | S $\$ P |
 | --- | --- | ----- | ----- | ----------------- | ------- |
 | V   | V   | V     | V     | V                 | V       |
 | V   | F   | F     | V     | F                 | F       |
