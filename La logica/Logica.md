@@ -87,12 +87,12 @@ Si la proposición es ==bicondicional== (Si y solo si), solamente será ==verdad
 | F   | F   | V       |
 ¿Cómo quedaría la tabla entonces con los conectores vistos?
 
-| S   | P   | S ^ P | S v P | S $\rightarrow$ P | S $\$ P |
-| --- | --- | ----- | ----- | ----------------- | ------- |
-| V   | V   | V     | V     | V                 | V       |
-| V   | F   | F     | V     | F                 | F       |
-| F   | V   | F     | V     | V                 | F       |
-| F   | F   | F     | F     | V                 | V       |
+| S   | P   | S ^ P | S v P | S $\rightarrow$ P | S $\leftrightarrow$ P |
+| --- | --- | ----- | ----- | ----------------- | --------------------- |
+| V   | V   | V     | V     | V                 | V                     |
+| V   | F   | F     | V     | F                 | F                     |
+| F   | V   | F     | V     | V                 | F                     |
+| F   | F   | F     | F     | V                 | V                     |
 
 ### Creador de las tablas
 El padre de estas tablas fue el filósofo *Ludwig Wittgenstein*, que las expuso en su obra "*El Tractatus Logico-Philosophicus*". Además de que también se reconoce al lógico estadounidense *Charles Peirce* como uno de los primeros en usarlas de forma rudimentaria en los finales del siglo XIX.
