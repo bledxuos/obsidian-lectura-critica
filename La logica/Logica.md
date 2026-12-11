@@ -74,8 +74,7 @@ Si la proposición tiene una condicional (Si... entonces...), será ==falsa si y
 | V   | F   | F                 |
 | F   | V   | V                 |
 | F   | F   | V                 |
-Si la proposición es ==bicondicional== (Si y solo si), solamente será ==verdadera si ambas premisas tienen el mismo valor de verdad==, o sea, si son verdaderas o falsas; si alguna es verdadera y la otra falsa, será falsa entonces. La bicondicional se vería así: S ==<->== P.
-S: Tengo sida
+Si la proposición es ==bicondicional== (Si y solo si), solamente será ==verdadera si ambas premisas tienen el mismo valor de verdad==, o sea, si son verdaderas o falsas; si alguna es verdadera y la otra falsa, será falsa entonces. La bicondicional se vería así: S ==<->== P.S: Tengo sida
 P: Tuve sexo
 S <-> P: Tengo sida si y solamente si tuve sexo
 
