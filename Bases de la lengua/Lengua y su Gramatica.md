@@ -81,11 +81,11 @@ Estos son aquellos que ==modifican sustantivos== para darle mas detalles, señal
   - Superlativos: El mas astuto, los mas divertidos, lo menos entretenido, etc.
 ### Adverbios[^3]: 
 Son aquellas palabras que ==modifican a los verbos, adjetivos o a otros adverbios==, proporcionando datos adicionales sobre el tiempo, lugar, modo, cantidad, etc. 
-	 **Tipos de adverbios:**
-	 - De lugar (Dos pajaros de un tiro): Estos ponen una relacion estrecha entre lo que sucede y de paso dan su respuesta. Por ejemplo: ¿Dónde se hará? Allá, acá, ahí, etc.
-	 - De tiempo (La misma de arriba): Ponen la informacion del tiempo del suceso y responden su interrogante de una: ¿Cuando mori? Cuando la conoci...
-	 - De modo (el proceso): Estos muestran como se hizo algo y consecutivamente responden a la pregunta, como: ¿Cómo?, ¿de que forma?, etc.
-	 - De cantidad (que tanto): Muestran la cantidad de especifica de como se hizo algo y tambien responden a la pregunta: ¿Cuanto?.
+**Tipos de adverbios:**
+- De lugar (Dos pajaros de un tiro): Estos ponen una relacion estrecha entre lo que sucede y de paso dan su respuesta. Por ejemplo: ¿Dónde se hará? Allá, acá, ahí, etc.
+- De tiempo (La misma de arriba): Ponen la informacion del tiempo del suceso y responden su interrogante de una: ¿Cuando mori? Cuando la conoci...
+- De modo (el proceso): Estos muestran como se hizo algo y consecutivamente responden a la pregunta, como: ¿Cómo?, ¿de que forma?, etc.
+- De cantidad (que tanto): Muestran la cantidad de especifica de como se hizo algo y tambien responden a la pregunta: ¿Cuanto?.
 
 ### Verbos 
 Estas palabras son las que nos muestran las acciones, estados o procesos de una entidad o suceso.
