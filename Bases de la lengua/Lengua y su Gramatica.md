@@ -59,13 +59,13 @@ Son aquellos que dan el significado a cada palabra, los sustantivos son los que 
 ### Pronombres
 Son aquellas palabras que sustituyen a otros terminos que hacen referencia a entidades o objetos de un momento especifico (tipo como si simplificaran: Andres es feo -> El es feo). Por ejemplo: Mis amigos son drogadictos -> Ellos son drogadictos. 
 Al igual que los sustantivos, estos tambien tienen sus propias clasificaciones:
-	- Personales: Tu, yo, el, nosotros, vosotros, ellos, etc.
-	- Demostrativos: Este, aquel, eso. estos, aquellos, etc.
-	- Indefinidos: Nada, algo, todo, nadie, alguien, varios, bastantes, etc.
-	- Numerales. un, dos, tercero, cuarto, etc.
-	- Relativo: Que, quien, cuyo, cual, cuantos, como, etc.
-	- Posesivos: Mio, tuyo, nuestro, vuestro, suyo, etc.
-	- Interrogativos: Qué, como, cuanto, cuando, donde, cual, etc.
+- Personales: Tu, yo, el, nosotros, vosotros, ellos, etc.
+- Demostrativos: Este, aquel, eso. estos, aquellos, etc.
+- Indefinidos: Nada, algo, todo, nadie, alguien, varios, bastantes, etc.
+- Numerales. un, dos, tercero, cuarto, etc.
+- Relativo: Que, quien, cuyo, cual, cuantos, como, etc.
+- Posesivos: Mio, tuyo, nuestro, vuestro, suyo, etc.
+- Interrogativos: Qué, como, cuanto, cuando, donde, cual, etc.
 ### Adjetivos: 
 Estos son aquellos que ==modifican sustantivos== para darle mas detalles, señalando cualidades, caracteristicas, etc. Por ejemplo: "La chica linda", en esta, su adjetivo seria "linda" ya que nos explica una cualidad de la "chica" mencionada.
 	 **Tipos de Adjetivos:**
