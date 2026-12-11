@@ -77,7 +77,7 @@ Un argumento ==es un conjunto de razones o evidencias== que se presentan de mane
 - Argumentos de Autoridad (Aqui lo se yo, porque soy la verga): Son aquellos que ==sostienen su conclusion por medio del prestigio==, autoridad o estigma social que tenga la persona que lo afirma. Por ejemplo: "Si tu caminas descalzo te va a dar gripa. ¿Porque? Porque yo lo digo."
 - Argumentos probabilistcos: Son aquellos que mantienen sus ==conclusiones por medio de la estadistica o por probabilidad==, usando a los numeros para saber si la conclusion sera verdadera o no. Por ejemplo: "Si caigo de cabeza, hay un 70% de probabilidad de que quede mas estupido".
 - Argumentos afectivos o emotivos: Estos llegan a la conclusion por medio de premisas no racionales, si no que por medio del sentimiento (amor o afecto), es decir, ==no hay mente, solo esta el corazon....==
-- Argumentos por analogia: Estos son los que alcanzan la ==conclusion por medio de una comparacion== entre diferentes referentes. Por ejemplo: "Esta venta fue tan facil, como suicidarse".
+- Argumentos por analogía: Estos son los que alcanzan la ==conclusion por medio de una comparacion== entre diferentes referentes. Por ejemplo: "Esta venta fue tan fácil, como suicidarse".
 
 ## Tema y el Rema
 Es la manera en la que podemos conceptualizar la información que nos da el tema, donde el tema ==es la informacion conocida==, mientras que el rema ==es la informacion nueva del tema==. 
