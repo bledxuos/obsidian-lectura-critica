@@ -73,10 +73,10 @@ Estos son aquellos que ==modifican sustantivos== para darle mas detalles, señal
 	 - Demostrativos: Esto, eso, aquel, aquello, etc.
 	 - Posesivos: Mi, tu, su, tuyo, nuestro, etc.
 	 - Numerales: Primero, segundo, varios, muchos, pocos, etc.
-	 - Gentilicios: Español, ruso, alemán, italiano, portugués, etc.- Indefinidos: Varios, pocos, escasos, ninguno, etc.
-- Interrogativos: Qué, cuál, como, etc.
-- Exclamativos: Que felicidad, es... bellísimo, que escaso, etc.
-- Comparativos: Mas astuto, mas divertido, menos entretenido, etc.
+	 - Gentilicios: Español, ruso, alemán, italiano, portugués, etc.
+	 - Indefinidos: Varios, pocos, escasos, ninguno, etc.
+	 - Interrogativos: Qué, cuál, como, etc.
+	 - Exclamativos: Que felicidad, es... bellísimo, que escaso, etc.- Comparativos: Mas astuto, mas divertido, menos entretenido, etc.
 - Superlativos: El mas astuto, los mas divertidos, lo menos entretenido, etc.
 ### Adverbios[^3]: 
 Son aquellas palabras que ==modifican a los verbos, adjetivos o a otros adverbios==, proporcionando datos adicionales sobre el tiempo, lugar, modo, cantidad, etc. 
