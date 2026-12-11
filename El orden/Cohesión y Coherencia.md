@@ -5,6 +5,7 @@ En conclusión, estos dos se complementan mutuamente, *donde uno da la estructur
 ## Cohesión
 Más profundamente, la cohesión es el nivel de vinculación que existe entre los distintos elementos de un texto (unión de palabra entre palabra), teniendo una secuencia estructurada de las palabras, oraciones o párrafos para que fluyan de forma "natural" con el fin de que una palabra conduzca a la otra (al igual que una oración a otra, como ocurre con los párrafos y demás). A un texto que cumple con este orden se le denomina «cohesionado».
 ### Referencias
+#### Anáforicas
 
 
 ### Tipos de conectores
