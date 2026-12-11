@@ -81,8 +81,8 @@ Un argumento ==es un conjunto de razones o evidencias== que se presentan de mane
 
 ## Tema y el Rema
 Es la manera en la que podemos conceptualizar la informacion que nos da el tema, donde el tema ==es la informacion conocida==, mientras que el rema ==es la informacion nueva del tema==. 
-- Algunas formas de ver el tema son: Tema/Topico/Presuposicion/Informacion conocida
-- Para el Rema son: Rema/foco/asercion/informacion nueva.
+- Algunas formas de ver el tema son: Tema/Tópico/Presuposición/Información conocida
+- Para el Rema son: Rema/foco/aserción/informacion nueva.
 
 Estos sirven para describir la progresión temática del texto desde un punto de vista informativo. Teniendo estas dos una relación vital para la coherencia y cohesion de un texto, permitiendo que los lectores procesen y comprendan la información de una mejor manera[^4].
 [^1]: Cabe aclarar que no todas las oraciones seran proposiciones, pero al contrario, todas las proposiciones si pueden ser oraciones.
