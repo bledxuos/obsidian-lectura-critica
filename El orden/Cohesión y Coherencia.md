@@ -84,7 +84,7 @@ Es la manera en la que podemos conceptualizar la información que nos da el tema
 - Algunas formas de ver el tema son: Tema/Tópico/Presuposición/Información conocida
 - Para el Rema son: Rema/foco/aserción/informacion nueva.
 
-Estos sirven para describir la progresión temática del texto desde un punto de vista informativo. Teniendo estas dos una relación vital para la coherencia y cohesion de un texto, permitiendo que los lectores procesen y comprendan la información de una mejor manera[^4].
+Estos sirven para describir la progresión temática del texto desde un punto de vista informativo. Teniendo estas dos una relación vital para la coherencia y cohesión de un texto, permitiendo que los lectores procesen y comprendan la información de una mejor manera[^4].
 [^1]: Cabe aclarar que no todas las oraciones seran proposiciones, pero al contrario, todas las proposiciones si pueden ser oraciones.
 
 [^1]: Es como un "Si yo no la puedo tener, nadie la tendra" o un "O todos vivimos o todos morimos, pero siempre estaremos juntos"
