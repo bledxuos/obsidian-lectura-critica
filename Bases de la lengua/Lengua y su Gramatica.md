@@ -115,7 +115,7 @@ Son aquellas palabras que ==conectan== las oraciones, frases o las propias palab
    Copulativas (add): Agregan o suman, como "e" o "y".
     Disyuntivas (varian): Son una opcion o una alternativa, como "o" o "u".
     - Adversativas (VS): Tienen un contraste o oposicion, como "pero".
-		- Explicativas: Su funcion es aclarar o explicar, como ; "es decir".
+    - Explicativas: Su funcion es aclarar o explicar, como ; "es decir".
 - ##### Subordinantes:
 	 Las conjunciones subordinantes conectan una frase principal con una secundaria o subordinada, dando a pie a una relacion de dependencia, teniendo 6 clasificaciones:
 		- Causales: Muestran la causa o motivo, se suele usar el "porque".
