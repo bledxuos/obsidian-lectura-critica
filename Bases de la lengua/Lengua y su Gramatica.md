@@ -105,7 +105,7 @@ Tipos de preposiciones:
 - Pre. Causa (Peru´nt): Señalan el motivo o razon. Por ejemplo: "Murio **por culpa de** la bala".
 - Pre. Finalidad (El porqué): Indican el proposito o objetivo: "Veo su k-drama favorito **para** entenderla mas".
 - Pre. Modo (Cómo): Muestran como se hizo algo: "La bala salio impulsada **por el empuje** de la pólvora".
-- Pre. de pertenencia (posesion): Señalan la posesion o relaciond de algo: "Esa es **mi** laptop".
+- Pre. de pertenencia (posesión): Señalan la posesion o relaciond de algo: "Esa es **mi** laptop".
 
 ### Conjunciones
 Son aquellas palabras que ==conectan== las oraciones, frases o las propias palabras dentro de una oracion, creando relaciones gramaticales y con significado entre cada una (sintáctica y semántica).
