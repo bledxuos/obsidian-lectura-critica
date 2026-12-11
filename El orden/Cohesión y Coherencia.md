@@ -18,7 +18,8 @@ Junto a las anáforas están las *elipsis*, que se encargan de eliminar palabras
 Estas son las menciones sobre algo que sucederá más adelante, como si se fuese a dar un *spoiler* o anticipar una parte del texto que aún no se ha mencionado:
 - Ella **me enseñó algo** que no olvidaré: no toda pregunta necesita una respuesta. 
 #### Sustitución
-Literalmente como su nombre lo dice es el cambio de una palabra por otra con el mismo significado para evitar la repetición, de esta tenemos dos 
+Literalmente como su nombre lo dice es el cambio de una palabra por otra con el mismo significado para evitar la repetición, de esta tenemos dos formas:
+-
 
 ### Tipos de conectores
 También llamados conjunciones o nexos, son palabras o frases que se usan para unir diferentes partes de un texto, como oraciones y párrafos, con la función principal de establecer una relación lógica entre las ideas, permitiendo una mayor facilidad para pasar de una a otra y la conexión entre ellas. Dejando un claro hilo conector de un párrafo a una oración, de una frase a una palabra, etc. Algunos de ellos son:
