@@ -129,7 +129,7 @@ Estos esquemas argumentales son comunes tanto en el uso cotidiano como en los co
 1. Modus ponens: Si el ==antecedente es verdadero==, entonces su ==consecuente será verdadero== también. Su estructura es: Si P $\rightarrow$  Q = P es verdadero, por lo tanto, Q será verdadero. 
    Ejemplo: Si yo soy gay, entonces chupo pene. Por lo tanto, yo chupo pene.
 2. Modus tollens: Si el antecedente no es verdadero, su consecuente no va a ser verdadero. Su estructura es: P $\rightarrow$  Q = ¬P, entonces Q es falso.
-   Ejemplo: Hoy yo fui a trabajar, entonces me colé en TransMilenio = (¬) Hoy no fui a trabajar, entonces no me colé en TransMilenio.
+   Ejemplo: Hoy yo fui a trabajar, entonces me colé en Transmilenio = (¬) Hoy no fui a trabajar, entonces no me colé en Transmilenio.
 3. Silogismo disyuntivo (Al menos una...): Si una de las premisas es falsa, entonces la otra debe ser verdadera. Su estructura es: P v Q = ¬P $\rightarrow$  Q.
    Ejemplo: Hoy estudio o me pierdo en su mirada -> Hoy no estudié, pero sí me perdí en su mirada...
 4. Simplificación (Ambas son verdaderas): Si una conjunción es verdadera, entonces cada una de sus premisas es verdadera. Su estructura es: P ^ Q.
