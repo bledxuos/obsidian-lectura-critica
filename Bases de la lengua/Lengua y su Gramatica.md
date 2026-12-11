@@ -91,8 +91,8 @@ Son aquellas palabras que ==modifican a los verbos, adjetivos o a otros adverbio
 Estas palabras son las que nos muestran las acciones, estados o procesos de una entidad o suceso.
 Tipos de Verbo[^4]s:
 - V. Regulares (Mantiene su significado): Estos tienen un patron estable de conjugacion, donde el significado base sigue estando, Por ejemplo: Amar "Yo la ***amo*** aunque nunca sera reciproco...".
-	- V. Irregulares (es lo mismo pero es diferente): Los Verbos Irregulares no siguen el patro estable de la conjugacion y tienen cambios notables en su raiz o terminacion, Por ejemplo: Oír "Yo ***oí*** como gritaba". 
-		- V. Transitivo (De mi: para:) Estos necesitan de complemento directo para que puedan tener sentido, ya que su verbo transita o va a hacia otra entidad. Por ejemplo: "Yo voy para la escuela".
+- V. Irregulares (es lo mismo pero es diferente): Los Verbos Irregulares no siguen el patro estable de la conjugacion y tienen cambios notables en su raiz o terminacion, Por ejemplo: Oír "Yo ***oí*** como gritaba". 
+- V. Transitivo (De mi: para:) Estos necesitan de complemento directo para que puedan tener sentido, ya que su verbo transita o va a hacia otra entidad. Por ejemplo: "Yo voy para la escuela".
 		- V. Intransitivos (Lo opuesto al transitivo): Este verbo no necesita de un complemento directo o de un verbo en el cual recaiga la accion, ya que se complementa de manera autonoma o junto a otro complemento, Por ejemplo: "Yo estoy de camino a la casa".
 		- V. Copulativos (Conectores): Los V. Copulativos conectan al sujeto o entidad a una característica, donde usualmente suelen usarse "ser", "estar" o "parecer".
 
