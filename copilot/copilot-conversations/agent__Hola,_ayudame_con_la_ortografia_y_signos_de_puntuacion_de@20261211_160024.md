@@ -13,4 +13,5 @@ tags:
 [Timestamp: 2026/12/11 16:00:24]
 
 **ai**: 
+<!-- copilot-message {"tools":["read (read): El orden/Cohesión y Coherencia.md"]} -->
 [Timestamp: 2026/12/11 16:00:24]
