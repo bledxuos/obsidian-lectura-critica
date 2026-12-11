@@ -15,7 +15,7 @@ lastAccessedAt: 1794609554662
 <!-- copilot-message {"notes":["Las palabras/Las palabras y sus significados.md"]} -->
 [Timestamp: 2026/11/13 17:31:56]
 
-**ai**: He organizado la sección **Tipos de signos de puntuación** en [[Cohesion y Coherencia]], que era donde se encontraban los signos de puntuación en el vault.
+**ai**: He organizado la sección **Tipos de signos de puntuación** en [[Cohesión y Coherencia]], que era donde se encontraban los signos de puntuación en el vault.
 
 Los cambios realizados fueron:
 - Reemplacé el formato anterior con barras (`|`) y tabulaciones irregulares por una **lista jerárquica en Markdown** agrupada por categoría (**Separadores de ideas**, **Conexión de ideas**, **Clasificación de relaciones** y **Marcación de pausas y entonación**).
@@ -30,7 +30,7 @@ Los cambios realizados fueron:
 
 **ai**: He organizado la puntuación, la estructura y el subrayado de palabras clave (`==...==`) en los archivos del vault:
 
-- [[Cohesion y Coherencia]]: Reorganicé la sección de **Tipos de signos de puntuación** en una lista jerárquica agrupada por función y corregí errores menores de escritura.
+- [[Cohesión y Coherencia]]: Reorganicé la sección de **Tipos de signos de puntuación** en una lista jerárquica agrupada por función y corregí errores menores de escritura.
 - [[Las palabras y sus significados]]: Ordené la puntuación, corregí las jerarquías de listas (como la separación entre **Sinonimia** y **Homonimia**) y subrayé los conceptos principales (==Semántica==, ==Pragmática==, ==Significante==, ==Significado==, ==Monosemia==, ==Antonimia==, ==Sinonimia==, ==Homonimia==, etc.).
 - [[Diccionario]]: Mejoré la puntuación y subrayé cada término junto con su idea central.
 - [[burgués]] y [[Lobo de estepario]]: Organicé la puntuación en párrafos y subrayé las ideas clave de análisis (==punto medio==, ==dualidad humana y animal==, ==«moneda dorada»==, ==mutar su yo==, ==aceptación mutua==, etc.).
