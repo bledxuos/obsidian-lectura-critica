@@ -80,7 +80,7 @@ Un argumento ==es un conjunto de razones o evidencias== que se presentan de mane
 - Argumentos por analogia: Estos son los que alcanzan la ==conclusion por medio de una comparacion== entre diferentes referentes. Por ejemplo: "Esta venta fue tan facil, como suicidarse".
 
 ## Tema y el Rema
-Es la manera en la que podemos conceptualizar la informacion que nos da el tema, donde el tema ==es la informacion conocida==, mientras que el rema ==es la informacion nueva del tema==. 
+Es la manera en la que podemos conceptualizar la información que nos da el tema, donde el tema ==es la informacion conocida==, mientras que el rema ==es la informacion nueva del tema==. 
 - Algunas formas de ver el tema son: Tema/Tópico/Presuposición/Información conocida
 - Para el Rema son: Rema/foco/aserción/informacion nueva.
 
