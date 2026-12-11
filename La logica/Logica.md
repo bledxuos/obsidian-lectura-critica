@@ -65,8 +65,8 @@ Dentro de los conjuntos, si es una *disyunción*, es la *unión* de los conjunto
 
 Si la proposición tiene una condicional (Si... entonces...), será ==falsa si y solo si la condición (S) se cumple, pero no el resultado (P)==; en los demás casos, será verdadera:
 1. S: Estudio
-P: Entré a estudiar medicina
-S -> P: Si estudio, entonces entraré a estudiar medicina
+2. P: Entré a estudiar medicina
+3. S -> P: Si estudio, entonces entraré a estudiar medicina
 
 | S   | P   | S $\rightarrow$ P |
 | --- | --- | ----------------- |
