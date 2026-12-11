@@ -98,14 +98,14 @@ Tipos de Verbo[^4]s:
 
 ### Preposiciones
 Son las palabras que establecen relaciones entre los elementos de una oracion como:
-	Tipos de preposiciones:
-	- Lugar: Muestran un punto fisico, por ejemplo "en", "en la casa".
-	- Tiempo: Muestran una relacion temporal, por ejemplo: "a las": Nos vemos a las 7.
-	- Pre. Direccion: Indica el lugar, dirección o destino de una accion: "Vamos a subir la montaña"
-	- Pre. Causa (Peru´nt): Señalan el motivo o razon. Por ejemplo: "Murio **por culpa de** la bala".
-	- Pre. Finalidad (El porqué): Indican el proposito o objetivo: "Veo su k-drama favorito **para** entenderla mas".
-	- Pre. Modo (Cómo): Muestran como se hizo algo: "La bala salio impulsada **por el empuje** de la pólvora".
-	- Pre. de pertenencia (posesion): Señalan la posesion o relaciond de algo: "Esa es **mi** laptop".
+Tipos de preposiciones:
+- Lugar: Muestran un punto fisico, por ejemplo "en", "en la casa".
+- Tiempo: Muestran una relacion temporal, por ejemplo: "a las": Nos vemos a las 7.
+- Pre. Direccion: Indica el lugar, dirección o destino de una accion: "Vamos a subir la montaña"
+- Pre. Causa (Peru´nt): Señalan el motivo o razon. Por ejemplo: "Murio **por culpa de** la bala".
+- Pre. Finalidad (El porqué): Indican el proposito o objetivo: "Veo su k-drama favorito **para** entenderla mas".
+- Pre. Modo (Cómo): Muestran como se hizo algo: "La bala salio impulsada **por el empuje** de la pólvora".
+- Pre. de pertenencia (posesion): Señalan la posesion o relaciond de algo: "Esa es **mi** laptop".
 
 ### Conjunciones
 Son aquellas palabras que ==conectan== las oraciones, frases o las propias palabras dentro de una oracion, creando relaciones gramaticales y con significado entre cada una (sintáctica y semántica).
