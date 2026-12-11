@@ -118,12 +118,12 @@ Son aquellas palabras que ==conectan== las oraciones, frases o las propias palab
   - Explicativas: Su funcion es aclarar o explicar, como ; "es decir".
 - ##### Subordinantes:
   Las conjunciones subordinantes conectan una frase principal con una secundaria o subordinada, dando a pie a una relacion de dependencia, teniendo 6 clasificaciones:
-		- Causales: Muestran la causa o motivo, se suele usar el "porque".
-		- Temporales: Indican el tiempo, se suele usar el "cuando", "mientras", etc.
-		- Finales: Señalan la causa o finalidad del suceso, se usa: a fin de, para que, ya que, etc.
-		- Condicionales: Usan una condicion, por ejemplo: Si, siempre que, solo si, etc.
-		- Concesivas (Obstaculo): Muestran una concencion o dificultad para lograr algo, no necesariamente ese "problema" impidio ese resultado, se suele usar "aunque", "por mas que", etc.
-		- Consecuntivas (Resultado): Indican la consecuencia o resultado, como por ejemplo: Por lo tanto, de modo que, etc.
+  - Causales: Muestran la causa o motivo, se suele usar el "porque".
+  - Temporales: Indican el tiempo, se suele usar el "cuando", "mientras", etc.
+  - Finales: Señalan la causa o finalidad del suceso, se usa: a fin de, para que, ya que, etc.
+  - Condicionales: Usan una condicion, por ejemplo: Si, siempre que, solo si, etc.
+  - Concesivas (Obstaculo): Muestran una concencion o dificultad para lograr algo, no necesariamente ese "problema" impidio ese resultado, se suele usar "aunque", "por mas que", etc.
+  - Consecuntivas (Resultado): Indican la consecuencia o resultado, como por ejemplo: Por lo tanto, de modo que, etc.
 #### Nexos
 Son aquellos que agregan una idea adicional o conectan dos oraciones dentro de una misma idea. Por ejemplo: "Yo la quiero a ella y aun así me duele quererla", donde el nexo seria "y aun así".
 Los nexos suelen ser utiles para identificar el verbo dentro de una frase, principalmente cuando ==ambos== estan en forma ==indicativa==, el verbo que este ==antes== del nexo sera el verbo principal. 
