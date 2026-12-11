@@ -49,29 +49,29 @@ La puntuación es el factor primordial de un texto, ya que permite organizar y e
 	- **Exclamaciones (`¡!`):** Estos señalan emociones fuertes o énfasis, permitiendo transmitir el tono emocional del texto.
 
 ## Coherencia
-Es la ==conexion logica y ordenada de las ideas== para que el lector pueda seguir y entender el contenido del texto sin problemas. Un texto coherente tiene un ==tema central o una idea central en la cual las ideas secundarias se organizan al rededor de ella==, manteniendo una orden directa y clara con esta, donde un texto coherente es aquel que ==sus significados se mantienen== a lo largo de la lectura, teniendo los elementos necesarios para transmitir el mensaje de forma clara.
-### Caracteristicas de un texto coherente
- * Unidad Tematica: Un texto coherente ==se centra en un idea principal o tema central== y sus ideas demas ideas van a estar relacionadas a la idea central, desarrollando y aportando mas datos relevantes a la misma.
- * Progresion logica: Las ideas se presentan de manera logica, ==avanzando desde lo mas general hasta lo mas especifico== o teniendo una secuencia temporal o logica. Aunque ==se puede romper== en ciertos casos donde no se siga un orden establecido, donde algunos textos pueden iniciar por el nudo, desenlace, etc.
- * Consistencia: Este hace referencia que el estilo, tono y terminologia del lenguaje se mantienen constantes a lo largo del texto, ==evitando contradicciones o cambios bruscos.==
-## Juicios o Proposiciones
-La ==proposicion== o un juicio es una relacion (sease afirmativa o negativa) que se establece en un concepto con ==sujeto y un predicado.==
-Las proposiciones pueden ser tanto verdaderas o falsas; a partir de esto nacen las preguntas, ordenes y las exclamaciones, siendo ==solamente posible afirmarlas o negarlas==; Una pregunta puede ser respuesta, al igual que una orden puede darse y una exclamación puede proferirse, mas sin embargo ninguna puede ser verdadera o falsa ni juzgarlas como tal[^1].
-### Clasificaciones de las Proposiciones
+Es la ==conexión lógica y ordenada de las ideas== para que el lector pueda seguir y entender el contenido del texto sin problemas. Un texto coherente tiene un ==tema central o una idea central alrededor de la cual se organizan las ideas secundarias==, manteniendo un orden directo y claro con esta. Un texto coherente es aquel en el que ==sus significados se mantienen== a lo largo de la lectura, teniendo los elementos necesarios para transmitir el mensaje de forma clara.
+### Características de un texto coherente
+ * Unidad temática: Un texto coherente ==se centra en una idea principal o tema central== y sus demás ideas van a estar relacionadas con la idea central, desarrollando y aportando más datos relevantes a la misma.
+ * Progresión lógica: Las ideas se presentan de manera lógica, ==avanzando desde lo más general hasta lo más específico== o teniendo una secuencia temporal o lógica. Aunque ==se puede romper== en ciertos casos donde no se siga un orden establecido, ya que algunos textos pueden iniciar por el nudo, desenlace, etc.
+ * Consistencia: Esta hace referencia a que el estilo, tono y terminología del lenguaje se mantienen constantes a lo largo del texto, ==evitando contradicciones o cambios bruscos.==
+## Juicios o proposiciones
+La ==proposición== o juicio es una relación (sea afirmativa o negativa) que se establece en un concepto con ==sujeto y un predicado.==
+Las proposiciones pueden ser tanto verdaderas como falsas; a partir de esto nacen las preguntas, órdenes y las exclamaciones, siendo ==solamente posible afirmarlas o negarlas==. Una pregunta puede responderse, al igual que una orden puede darse y una exclamación puede proferirse; sin embargo, ninguna puede ser verdadera o falsa ni juzgarse como tal[^1].
+### Clasificaciones de las proposiciones
 * Por cualidad:
-	  El juicio es afirmativo cuando la relacion del sujeto con el predicado se da de forma conveniente, es decir, cuando su relacion es positiva para ambos. Esto se expresaria como S ==es== P. 
-	  El juicio es negativo cuando la relacion entre el sujeto y predicado no son de forma negativa (No es correcta). Se expresa como S ==no es== P.
+	  El juicio es afirmativo cuando la relación del sujeto con el predicado se da de forma conveniente; es decir, cuando su relación es positiva para ambos. Esto se expresaría como S ==es== P. 
+	  El juicio es negativo cuando la relación entre el sujeto y el predicado no es de forma conveniente (no es correcta). Se expresa como S ==no es== P.
 * Por cantidad:
-	  Este hace referencia a cuanto abarca el sujeto del predicado:
-		 El Juicio es ==Universal== cuando el sujeto posee la mayor (o total) cantidad de seres u objetos, expresandose con un cuantificador: ==Todo== S es P.
-		 El juicio es ==particular== si el sujeto posee la menor cantidad de seres o a una sola parte de los mismos, expresándose con el cuantificador ==Algun== S es P. 
+	  Esta hace referencia a cuánto abarca el sujeto del predicado:
+		 El juicio es ==universal== cuando el sujeto posee la mayor (o total) cantidad de seres u objetos, expresándose con un cuantificador: ==Todo== S es P.
+		 El juicio es ==particular== si el sujeto posee la menor cantidad de seres o a una sola parte de los mismos, expresándose con el cuantificador: ==Algún== S es P. 
 ### Tipos de proposiciones
-- Proposiciones simples (Un hecho): Es donde hay una afirmacion o negacion que tiene solo una idea o hecho, sin contener mas proposiciones dentro de la misma oracion. Por ejemplo: "La laptop tiene luz".
-- Proposiciones compuestas (Contiene dos o mas proposiciones): Una proposicion compuesta incluye mas de dos proposiciones simples que ademas, contiene a los operadores logicos que une las dos proposiciones.
-	- Conectores logicos (los conectores):
-		- Conjuncion (y/^)[^1]: Es donde la proposicion es verdadera o falsa ==Solo si ambas partes== son verdaderas o falsas. Por ejemplo: Mi perra ladra ==y== yo tengo sida.
-		- Disyuncion (o/v)[^2]: Es una proposicion donde ==al menos una== de sus partes es verdadera. Por ejemplo: Hoy salgo a caminar ==o== me tiro de un puente.
-		- Condicional (==Causa y efecto==/->): Es una proposicion que se diferencia bastante facil ya que dice "Si A, entonces B". Donde A seria su antecedente (Su condicion o hipotesis) y B es el consecuente (el resultado o la conclusion). Por ejemplo: Si fumo cigarro entonces seré Arthur Morgan[^3].
+- Proposiciones simples (un hecho): Es donde hay una afirmación o negación que tiene solo una idea o hecho, sin contener más proposiciones dentro de la misma oración. Por ejemplo: "La laptop tiene luz".
+- Proposiciones compuestas (contienen dos o más proposiciones): Una proposición compuesta incluye más de dos proposiciones simples y, además, contiene operadores lógicos que unen las dos proposiciones.
+	- Conectores lógicos (los conectores):
+		- Conjunción ($y$ / $\land$)[^2]: Es donde la proposición es verdadera ==solo si ambas partes== son verdaderas. Por ejemplo: Mi perra ladra ==y== yo tengo sida.
+		- Disyunción ($o$ / $\lor$)[^3]: Es una proposición donde ==al menos una== de sus partes es verdadera. Por ejemplo: Hoy salgo a caminar ==o== me tiro de un puente.
+		- Condicional (==Causa y efecto== / $\rightarrow$): Es una proposición que se diferencia bastante fácil ya que dice "Si A, entonces B", donde A sería su antecedente (su condición o hipótesis) y B es el consecuente (el resultado o la conclusión). Por ejemplo: Si fumo cigarro, entonces seré Arthur Morgan[^4].
 
 ## Argumentos
 Un argumento ==es un conjunto de razones o evidencias== que se presentan de manera estructura o organizada para ==apoyar o contradecir una afirmación==, conclusión o punto de vista. Todo con el fin de persuadir a una audiencia de la validez o invalidez de una idea o veracidad o falsedad de la proposición.
