@@ -74,30 +74,30 @@ Las proposiciones pueden ser tanto verdaderas como falsas; a partir de esto nace
 		- Condicional (==Causa y efecto== / $\rightarrow$): Es una proposición que se diferencia bastante fácil ya que dice "Si A, entonces B", donde A sería su antecedente (su condición o hipótesis) y B es el consecuente (el resultado o la conclusión). Por ejemplo: Si fumo cigarro, entonces seré Arthur Morgan[^4].
 
 ## Argumentos
-Un argumento ==es un conjunto de razones o evidencias== que se presentan de manera estructura o organizada para ==apoyar o contradecir una afirmación==, conclusión o punto de vista. Todo con el fin de persuadir a una audiencia de la validez o invalidez de una idea o veracidad o falsedad de la proposición.
-### Tipos de Argumentos:
-- Argumentos deductivos (entender): Se basa en la ==deducción para llegar a las conclusión== por medio de afirmaciones generales o casos específicos. Por ejemplo: Para que las celulas hagan la mitosis, tienen que replicar sus organelos y condensar su ADN, por lo que van a agrandarse. 
-- Argumentos Inductivos (se usa un caso para dar una conclusion): Se basan en la ==observacion de casos especificos== para crear generalizaciones. Por ejemplo: Si en peru no comen palomas y hay vegetacion, entonces no es peru.
-- Argumentos abductivos (Un matrimonio): Estos hacen referencia a ==tomar dos o mas oraciones diferentes para despues unirlas== y sacar una conclusion que sea ==posible==, pero que no sera veridica. Por ejemplo: Si hoy me desvelo y mañana estudio, es posible que pase el examen de la nacho.
-- Argumentos Causales: Establecen relaciones ==causa y efecto== entre las premisas. Por ejemplo: Si hoy llueve mucho, entonces habran charcos.
-- Argumentos de Autoridad (Aqui lo se yo, porque soy la verga): Son aquellos que ==sostienen su conclusion por medio del prestigio==, autoridad o estigma social que tenga la persona que lo afirma. Por ejemplo: "Si tu caminas descalzo te va a dar gripa. ¿Porque? Porque yo lo digo."
-- Argumentos probabilistcos: Son aquellos que mantienen sus ==conclusiones por medio de la estadistica o por probabilidad==, usando a los numeros para saber si la conclusion sera verdadera o no. Por ejemplo: "Si caigo de cabeza, hay un 70% de probabilidad de que quede mas estupido".
-- Argumentos afectivos o emotivos: Estos llegan a la conclusion por medio de premisas no racionales, si no que por medio del sentimiento (amor o afecto), es decir, ==no hay mente, solo esta el corazon....==
-- Argumentos por analogía: Estos son los que alcanzan la ==conclusion por medio de una comparacion== entre diferentes referentes. Por ejemplo: "Esta venta fue tan fácil, como suicidarse".
+Un argumento ==es un conjunto de razones o evidencias== que se presentan de manera estructurada u organizada para ==apoyar o contradecir una afirmación==, conclusión o punto de vista. Todo con el fin de persuadir a una audiencia de la validez o invalidez de una idea, o de la veracidad o falsedad de una proposición.
+### Tipos de argumentos:
+- Argumentos deductivos (entender): Se basan en la ==deducción para llegar a la conclusión== por medio de afirmaciones generales o casos específicos. Por ejemplo: Para que las células hagan la mitosis, tienen que replicar sus organelos y condensar su ADN, por lo que van a agrandarse. 
+- Argumentos inductivos (se usa un caso para dar una conclusión): Se basan en la ==observación de casos específicos== para crear generalizaciones. Por ejemplo: Si en Perú no comen palomas y hay vegetación, entonces no es Perú.
+- Argumentos abductivos (un matrimonio): Estos hacen referencia a ==tomar dos o más oraciones diferentes para después unirlas== y sacar una conclusión que sea ==posible==, pero que no será verídica. Por ejemplo: Si hoy me desvelo y mañana estudio, es posible que pase el examen de la Nacho.
+- Argumentos causales: Establecen relaciones de ==causa y efecto== entre las premisas. Por ejemplo: Si hoy llueve mucho, entonces habrá charcos.
+- Argumentos de autoridad (Aquí lo sé yo, porque soy la verga): Son aquellos que ==sostienen su conclusión por medio del prestigio==, autoridad o estigma social que tenga la persona que lo afirma. Por ejemplo: "Si tú caminas descalzo, te va a dar gripa. ¿Por qué? Porque yo lo digo".
+- Argumentos probabilísticos: Son aquellos que mantienen sus ==conclusiones por medio de la estadística o por probabilidad==, usando los números para saber si la conclusión será verdadera o no. Por ejemplo: "Si caigo de cabeza, hay un 70 % de probabilidad de que quede más estúpido".
+- Argumentos afectivos o emotivos: Estos llegan a la conclusión por medio de premisas no racionales, sino por medio del sentimiento (amor o afecto); es decir, ==no hay mente, solo está el corazón...==
+- Argumentos por analogía: Estos son los que alcanzan la ==conclusión por medio de una comparación== entre diferentes referentes. Por ejemplo: "Esta venta fue tan fácil como suicidarse".
 
-## Tema y el Rema
-Es la manera en la que podemos conceptualizar la información que nos da el tema, donde el tema ==es la informacion conocida==, mientras que el rema ==es la informacion nueva del tema==. 
-- Algunas formas de ver el tema son: Tema/Tópico/Presuposición/Información conocida
-- Para el Rema son: Rema/foco/aserción/informacion nueva.
+## Tema y el rema
+Es la manera en la que podemos conceptualizar la información que nos da el texto, donde el tema ==es la información conocida==, mientras que el rema ==es la información nueva del tema==. 
+- Algunas formas de ver el tema son: tema / tópico / presuposición / información conocida.
+- Para el rema son: rema / foco / aserción / información nueva.
 
-Estos sirven para describir la progresión temática del texto desde un punto de vista informativo. Teniendo estas dos una relación vital para la coherencia y cohesión de un texto, permitiendo que los lectores procesen y comprendan la información de una mejor manera[^4].
-[^1]: Cabe aclarar que no todas las oraciones seran proposiciones, pero al contrario, todas las proposiciones si pueden ser oraciones.
+Estos sirven para describir la progresión temática del texto desde un punto de vista informativo, teniendo los dos una relación vital para la coherencia y cohesión de un texto, lo que permite que los lectores procesen y comprendan la información de una mejor manera[^5].
+[^1]: Cabe aclarar que no todas las oraciones serán proposiciones; al contrario, todas las proposiciones sí pueden ser oraciones.
 
-[^1]: Es como un "Si yo no la puedo tener, nadie la tendra" o un "O todos vivimos o todos morimos, pero siempre estaremos juntos"
+[^2]: Es como un "Si yo no la puedo tener, nadie la tendrá" o un "O todos vivimos o todos morimos, pero siempre estaremos juntos".
 
-[^2]: Si tiene una Y entonces la volteamos al revez y le quitamos el palito, es decir, la persinamos al revez.
+[^3]: Si tiene una Y, entonces la volteamos al revés y le quitamos el palito; es decir, la persignamos al revés.
 
-[^3]: Osea voy a tener la peste blanca (si, es una referencia a RDR 2)
+[^4]: O sea, voy a tener la peste blanca (sí, es una referencia a RDR 2).
 
 
-[^4]: Es decir, el tema es la informacion introductoria a la idea a tratar (tambien incluye la informacion asumida [Tambien las inferencias] o que ya conoce el lector), mientras que el rema sera las ideas, informacion o datos extras que complementan y desarrollan la idea principal.
+[^5]: Es decir, el tema es la información introductoria a la idea a tratar (también incluye la información asumida [también las inferencias] o que ya conoce el lector), mientras que el rema serán las ideas, información o datos extra que complementan y desarrollan la idea principal.
