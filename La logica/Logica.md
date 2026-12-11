@@ -17,7 +17,7 @@ Además, las proposiciones pueden ser oraciones, pero ==no todas las oraciones p
 	  Afirman o niegan un solo hecho (es decir, solo tienen una oración).
 - Compuestas:
 	Esta es aquella proposición que contiene 2 o más proposiciones simples que se unen por medio de diferentes operadores lógicos, que son:
-		- Conjunción (y): En donde la proposición será verdadera si ambas partes son verdaderas. Por ejemplo: Yo tengo cáncer y no hay cura.
+	- Conjunción (y): En donde la proposición será verdadera si ambas partes son verdaderas. Por ejemplo: Yo tengo cáncer y no hay cura.
 		- Disyunción (o): La proposición disyuntiva será verdadera si al menos una de sus partes es verdadera. Por ejemplo: Es de noche o es de día.
 		- Condición (si S entonces P): Esta posee una forma donde A es el antecedente-condición-hipótesis y B será el resultado o consecuente. Por ejemplo: Si me ejercito mucho, entonces ganaré musculatura.
 ## Tablas de verdad
