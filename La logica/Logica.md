@@ -52,8 +52,7 @@ Además de que, dentro de los conjuntos, una *conjunción* es la *intersección*
 
 Si la proposición tiene una ==disyunción== (v) y una de sus premisas es verdadera, entonces es verdadera; sin embargo, ==si ambas son falsas, entonces será falsa==:
 - S: Hoy hace sol
-- P: Está lloviendo
-- S v P: Hoy hace sol o está lloviendo
+- P: Está lloviendo S v P: Hoy hace sol o está lloviendo
 
 | S   | P   | S v P |
 | --- | --- | ----- |
