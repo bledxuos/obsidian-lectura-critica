@@ -126,7 +126,7 @@ Estos esquemas argumentales son comunes tanto en el uso cotidiano como en los co
 - Argumento **lógico** (Deducir): Son argumentos donde ==nacen a partir de generalidades para dar una conclusión específica==.
 
 ## Datos extras
-1. Modus ponens: Si el ==antecedente es verdadero==, entonces su ==consecuente será verdadero== también. Su estructura es: Si P -> Q = P es verdadero, por lo tanto, Q será verdadero. 
+1. Modus ponens: Si el ==antecedente es verdadero==, entonces su ==consecuente será verdadero== también. Su estructura es: Si P $\rightarrow$  Q = P es verdadero, por lo tanto, Q será verdadero. 
    Ejemplo: Si yo soy gay, entonces chupo pene. Por lo tanto, yo chupo pene.
 2. Modus tollens: Si el antecedente no es verdadero, su consecuente no va a ser verdadero. Su estructura es: P -> Q = ¬P, entonces Q es falso.
    Ejemplo: Hoy yo fui a trabajar, entonces me colé en TransMilenio = (¬) Hoy no fui a trabajar, entonces no me colé en TransMilenio.
