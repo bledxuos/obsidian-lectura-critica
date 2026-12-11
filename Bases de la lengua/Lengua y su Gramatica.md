@@ -111,7 +111,7 @@ Tipos de preposiciones:
 Son aquellas palabras que ==conectan== las oraciones, frases o las propias palabras dentro de una oracion, creando relaciones gramaticales y con significado entre cada una (sintáctica y semántica).
 #### Tipos de conjucion:
 - #### Coordinantes: 
-	Estas conectan elementos de la misma categoria gramatical como palabras sintagmas u oraciones independientes, esta posee 4 tipos clasificacion:
+  Estas conectan elementos de la misma categoria gramatical como palabras sintagmas u oraciones independientes, esta posee 4 tipos clasificacion:
 		- Copulativas (add): Agregan o suman, como "e" o "y".
 		- Disyuntivas (varian): Son una opcion o una alternativa, como "o" o "u".
 		- Adversativas (VS): Tienen un contraste o oposicion, como "pero".
