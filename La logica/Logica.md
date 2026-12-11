@@ -79,12 +79,12 @@ Si la proposición es ==bicondicional== (Si y solo si), solamente será ==verdad
 2. P: Tuve sexo.
 3. S <-> P: Tengo sida si y solamente si tuve sexo.
 
-| S   | P   | S <-> P |
-| --- | --- | ------- |
-| V   | V   | V       |
-| V   | F   | F       |
-| F   | V   | F       |
-| F   | F   | V       |
+| S   | P   | S $\leftrightarrow$ P |
+| --- | --- | --------------------- |
+| V   | V   | V                     |
+| V   | F   | F                     |
+| F   | V   | F                     |
+| F   | F   | V                     |
 ¿Cómo quedaría la tabla entonces con los conectores vistos?
 
 | S   | P   | S ^ P | S v P | S $\rightarrow$ P | S $\leftrightarrow$ P |
