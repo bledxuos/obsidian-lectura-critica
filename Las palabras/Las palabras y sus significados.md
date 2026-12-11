@@ -1,6 +1,6 @@
 Las palabras son el puente por el cual nosotros logramos comunicarnos de manera asertiva con otras personas u objetos, para lo cual el significado de cada palabra puede llegar a ser entendido de diferentes maneras según el contexto y la situación, que dependen del enfoque lingüístico o comunicativo que se adopte. El significado de cada palabra es estudiado desde dos campos que se complementan entre sí:
-	1. ==Semántica== (da el ==significado base== de la palabra, como el que está en un diccionario).
-	2. ==Pragmática== (busca el ==significado según el contexto== o la ==intención del locutor==).
+1. ==Semántica== (da el ==significado base== de la palabra, como el que está en un diccionario).
+2. ==Pragmática== (busca el ==significado según el contexto== o la ==intención del locutor==).
 Siendo estos dos partes vitales para poder comprender de una manera más óptima el lenguaje, su construcción y el significado que se transmite según el contexto.
 
 ## El signo lingüístico
