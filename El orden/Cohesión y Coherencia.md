@@ -16,7 +16,7 @@ Junto a las anáforas están las *elipsis* que se encargan de eliminar palabras 
 - **Todos estaban de acuerdo en que no debía ir**, que era una pérdida de dinero, de tiempo, <font color="#9bbb59">pero por más que opinaran</font>, decidí ir, por ti. 👍
 #### Catafóricas
 Estas son las menciones sobre algo que sucederá mas adelante, como si se fuese a dar un spoiler o es anticipar una parte del texto que no se ha mencionado:
-- Ella me enseño algo que no olvidare: no toda pregunta necesita una respuesta. 
+- Ella **me enseño algo** que no olvidare: no toda pregunta necesita una respuesta. 
 
 ### Tipos de conectores
 También llamados conjunciones o nexos, son palabras o frases que se usan para unir diferentes partes de un texto, como oraciones y párrafos, con la función principal de establecer una relación lógica entre las ideas, permitiendo una mayor facilidad para pasar de una a otra y la conexión entre ellas. Dejando un claro hilo conector de un párrafo a una oración, de una frase a una palabra, etc. Algunos de ellos son:
