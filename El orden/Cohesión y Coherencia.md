@@ -18,7 +18,7 @@ Junto a las anáforas están las *elipsis*, que se encargan de eliminar palabras
 Estas son las menciones sobre algo que sucederá más adelante, como si se fuese a dar un *spoiler* o anticipar una parte del texto que aún no se ha mencionado:
 - Ella **me enseñó algo** que no olvidaré: no toda pregunta necesita una respuesta. 
 #### Sustitución
-Literalmente como su nombre lo dice es el cambio de una palabra por otra con el mismo significado para evitar la repetición, de esta tenemos dos formas:
+Literalmente como su nombre lo dice es el cambio de una palabra por otra con el mismo significado para evitar la repetición. De esta tenemos dos formas:
 1. Léxica: Se usan sinónimos, hiperónimos, etc: Yo compre unos **audífonos**, los **auriculares** son negros.
 2. Nominalización: Convierte los verbos o adjetivos en sustantivos: Aquella noche fue oscura, ese momento no fue agradable.
 
