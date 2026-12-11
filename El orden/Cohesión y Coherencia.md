@@ -7,7 +7,7 @@ Más profundamente, la cohesión es el nivel de vinculación que existe entre lo
 ### Referencias
 #### Anafóricas
 Consiste en omitir o cambiar ciertas palabras para evitar su repetición dentro de un texto: 
-	- Pude seguir para continuar con lo nuestro, pero lo nuestro nunca fue nuestro... $\text {x}$ 
+	- Pude seguir para continuar con **lo nuestro**, pero lo nuestro nunca fue nuestro... $\text {x}$ 
 	- Quise seguir para continuar con lo nuestro, pero aquello que buscaba contigo no lo anhelabas...
 
 ### Tipos de conectores
