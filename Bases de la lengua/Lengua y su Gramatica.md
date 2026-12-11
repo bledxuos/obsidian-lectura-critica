@@ -112,8 +112,8 @@ Son aquellas palabras que ==conectan== las oraciones, frases o las propias palab
 #### Tipos de conjucion:
 - #### Coordinantes: 
   Estas conectan elementos de la misma categoria gramatical como palabras sintagmas u oraciones independientes, esta posee 4 tipos clasificacion:
-		- Copulativas (add): Agregan o suman, como "e" o "y".
-		- Disyuntivas (varian): Son una opcion o una alternativa, como "o" o "u".
+  - Copulativas (add): Agregan o suman, como "e" o "y".
+  - Disyuntivas (varian): Son una opcion o una alternativa, como "o" o "u".
 		- Adversativas (VS): Tienen un contraste o oposicion, como "pero".
 		- Explicativas: Su funcion es aclarar o explicar, como ; "es decir".
 - ##### Subordinantes:
