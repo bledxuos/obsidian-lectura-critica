@@ -50,8 +50,7 @@ S ^ P: Tengo un perro y compro comida para perros
 | F   | F   | F     |
 Además de que, dentro de los conjuntos, una *conjunción* es la *intersección* de los conjuntos.
 
-Si la proposición tiene una ==disyunción== (v) y una de sus premisas es verdadera, entonces es verdadera; sin embargo, ==si ambas son falsas, entonces será falsa==:
-S: Hoy hace sol
+Si la proposición tiene una ==disyunción== (v) y una de sus premisas es verdadera, entonces es verdadera; sin embargo, ==si ambas son falsas, entonces será falsa==:S: Hoy hace sol
 - P: Está lloviendo S v P: Hoy hace sol o está lloviendo
 
 | S   | P   | S v P |
