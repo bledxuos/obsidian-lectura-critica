@@ -73,8 +73,7 @@ Estos son aquellos que ==modifican sustantivos== para darle mas detalles, señal
 	 - Demostrativos: Esto, eso, aquel, aquello, etc.
 	 - Posesivos: Mi, tu, su, tuyo, nuestro, etc.
 	 - Numerales: Primero, segundo, varios, muchos, pocos, etc.
-- Gentilicios: Español, ruso, alemán, italiano, portugués, etc.
-- Indefinidos: Varios, pocos, escasos, ninguno, etc.
+	 - Gentilicios: Español, ruso, alemán, italiano, portugués, etc.- Indefinidos: Varios, pocos, escasos, ninguno, etc.
 - Interrogativos: Qué, cuál, como, etc.
 - Exclamativos: Que felicidad, es... bellísimo, que escaso, etc.
 - Comparativos: Mas astuto, mas divertido, menos entretenido, etc.
