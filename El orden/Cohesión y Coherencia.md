@@ -6,7 +6,7 @@ En conclusión, estos dos se complementan mutuamente, *donde uno da la estructur
 Más profundamente, la cohesión es el nivel de vinculación que existe entre los distintos elementos de un texto (unión de palabra entre palabra), teniendo una secuencia estructurada de las palabras, oraciones o párrafos para que fluyan de forma "natural" con el fin de que una palabra conduzca a la otra (al igual que una oración a otra, como ocurre con los párrafos y demás). A un texto que cumple con este orden se le denomina «cohesionado».
 ### Referencias
 #### Anafóricas
-Consiste en omitir 
+Consiste en omitir o cambiar ciertas palabras 
 
 ### Tipos de conectores
 También llamados conjunciones o nexos, son palabras o frases que se usan para unir diferentes partes de un texto, como oraciones y párrafos, con la función principal de establecer una relación lógica entre las ideas, permitiendo una mayor facilidad para pasar de una a otra y la conexión entre ellas. Dejando un claro hilo conector de un párrafo a una oración, de una frase a una palabra, etc. Algunos de ellos son:
