@@ -126,6 +126,7 @@ Son aquellas palabras que ==conectan== las oraciones, frases o las propias palab
   - Consecuntivas (Resultado): Indican la consecuencia o resultado, como por ejemplo: Por lo tanto, de modo que, etc.
 #### Nexos
 Son aquellos que agregan una idea adicional o conectan dos oraciones dentro de una misma idea. Por ejemplo: "Yo la quiero a ella y aun así me duele quererla", donde el nexo seria "y aun así".
+
 Los nexos suelen ser utiles para identificar el verbo dentro de una frase, principalmente cuando ==ambos== estan en forma ==indicativa==, el verbo que este ==antes== del nexo sera el verbo principal. 
 Por ejemplo: "Ella **estudio** arduamente durante meses **y** sus **esfuerzos** dieron sus frutos..." donde los verbos "estudio" y "esfuerzos" estan de forma indicativa, pero "esfuerzos" esta despues del nexo "y", por lo que el verbo principal sera "estudio".
 
