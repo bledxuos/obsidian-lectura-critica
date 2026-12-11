@@ -10,7 +10,7 @@ Consiste en omitir o cambiar ciertas palabras para evitar su repetición dentro 
 	- Pude seguir para continuar con **lo nuestro**, pero **lo nuestro** nunca fue **nuestro**... ❎
 	- Quise seguir para continuar con **lo nuestro**, pero aquello que **buscaba contigo** <font color="#974806">no lo anhelabas</font>... 👍 
 Dentro de las anáforas están las *elipsis* consiste en eliminar palabras que suelen ser redundantes, para que el lector rellene dicho espacio con su propia inferencia y contexto que proporcionan el escrito, dándole un mayor ritmo y un ahorro en las palabras usadas:
-	- Todos estaban de acuerdo en que no debia ir, que era una perdida de dinero, pero aunque todos seguian resaltando lo malo, decidir ir, por ti. ❎
+	- Todos estaban de acuerdo en que no debia ir, que era una perdida de dinero, pero aunque todos seguían resaltando lo malo, decidir ir, por ti. ❎
 
 ### Tipos de conectores
 También llamados conjunciones o nexos, son palabras o frases que se usan para unir diferentes partes de un texto, como oraciones y párrafos, con la función principal de establecer una relación lógica entre las ideas, permitiendo una mayor facilidad para pasar de una a otra y la conexión entre ellas. Dejando un claro hilo conector de un párrafo a una oración, de una frase a una palabra, etc. Algunos de ellos son:
