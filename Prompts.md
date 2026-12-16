@@ -1,4 +1,4 @@
-# Para recrear el examen de la nacho
+# Para recrear el examen de la nacho - 
 Okey, vamos a darle una mejor estructura al examen de lectura crítica tipo UNAL: este examen tiene en total 25 preguntas de lectura y tiene otras 5 preguntas en cada materia: matemáticas, naturales, sociales y análisis de imagen. En cada área la pregunta se responde con base en la lectura. 
 En su respectiva área (lectura crítica), el examen suele tener de dos a tres textos más infografías, fotos o diferentes recursos donde va desarrollando las preguntas; inclusive combina un texto y en una pregunta añade una cita u otro recurso diferente.
 En el examen de admisión se tiene una jerarquía de dificultad de preguntas que sería la siguiente:
