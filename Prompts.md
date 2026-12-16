@@ -39,4 +39,4 @@ En el examen de admisión se tiene una jerarquía de dificultad de preguntas que
     24. Interpretación de figuras literarias
 
 # Análisis textual -  poemas
-Vamos a practicar la intertextualidad por medio de poemas, la idea es que tu me vayas dando preguntas con el objetivo de que yo 
+Vamos a practicar la intertextualidad por medio de poemas, la idea es que tu me vayas dando preguntas con el objetivo de que yo haga un desarrollo sobre lo que entiendo, como lo relaciono 
