@@ -40,4 +40,4 @@ En el examen de admisión se tiene una jerarquía de dificultad de preguntas que
 
 # Análisis textual -  poemas
 Vamos a practicar la intertextualidad por medio de poemas, la idea es que tu me vayas dando preguntas con el objetivo de que yo haga un desarrollo sobre lo que entiendo, como lo relaciono, como lo percibo y como me siento en relación al poema, necesito que hagas preguntas que sean utiles que me permitan desarrollar y mejorar aun mas la inferencia, intertexualidad y comprensión de los textos, pasando de "en el texto dice a y pues eso" a "el texto aunque superficialmente nos menciona <a>, lo hace por las razones x, z, y. Esto se debe a que aunque no esta dentro del texto, nos da a entender que b, orientando las razones anteriores y originando <a>".
-Mi intención con esto es que cuando me toquen textos complejos dentro de la nacho, como los filosoficos o textos donde tenga que hacer uj
+Mi intención con esto es que cuando me toquen textos complejos dentro de la nacho, como los filosoficos o textos donde tenga que hacer inferencias mas comp
