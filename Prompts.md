@@ -39,4 +39,4 @@ En el examen de admisión se tiene una jerarquía de dificultad de preguntas que
     24. Interpretación de figuras literarias
 
 # Análisis textual -  poemas
-Vamos a practicar la intertextualidad de 
+Vamos a practicar la intertextualidad por medio de poemas
