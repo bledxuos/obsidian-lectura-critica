@@ -11,7 +11,7 @@
 - Casquivana: Es una mujer que tiene poca formalidad hacia los hombres, como las feministas extremistas.
 - Saudade: Es tener nostalgia por alguien o algo.
 - Heurística: Esta tiene 3 significados: 
-  1.  Desde lo academico es la disciplina que estudia el descubrimiento o la investigaci
+  1.  Desde lo academico es la disciplina que estudia el descubrimiento o la investigación.
 - Inexorable:
 - Magnánimo:
 - Aducción:
