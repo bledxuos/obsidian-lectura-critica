@@ -14,7 +14,7 @@
   1.  Desde lo académico es la disciplina que estudia el descubrimiento o la investigación.
   2. Desde lo psicológico es el conjunto de reglas que pueden explicar los procesos de: toma de decisiones, creación de juicios y solución de problemas. Si estos procesos son complejos o no, se sigue explicando toda la información de dicho proceso. 
   3. Informática: Es dar una solución aproximada a problemas complejos, no se tiene en cuenta si es correcta la respuesta o no, la idea es que sea aproximada.
-- Inexorable: Es algo que no cede, 
+- Inexorable: Es algo que no cede, no se puede convencer 
 - Magnánimo:
 - Aducción:
 - Axiología:
