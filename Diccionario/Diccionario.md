@@ -19,7 +19,7 @@
 - Aducción: Prácticamente es mostrar pruebas o justificaciones. Para la medicina es mover las extremidades a un plano horizontal, subiéndolo, quedando como en forma de T.
 - Axiología: Rama de la filosofía que se encarga de estudiar el valor de las cosas. 
 - Argüir: Es presentar una evidencia, prueba, razones o argumentos para poder sostener una afirmación o tesis con el fin de demostrar al espectador la validez de la idea. Para la lógica y retorica es darle coherencia y cohesión a las premisas para que se puedan conectar con las conclusiones.
-- Pueril: Se refiere a algo que esta vinculado a la puericia, donde la puericia es la vida entre la niñez y adolescencia
+- Pueril: Se refiere a algo que esta vinculado a la puericia, donde la puericia es la vida entre la niñez y adolescencia. Si 
 - Polisíndeton: 
 - Azurar: Es incitar, provocar o animar a que alguien haga algo, suelen ser mayormente para cosas malas...
 
