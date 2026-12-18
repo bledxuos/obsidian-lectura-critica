@@ -7,7 +7,7 @@
 - ==Lacónica==: Algo ==breve, conciso y directo==.
 - ==Diatriba==: Es un ==discurso, escrito o debate exaltado== en contra de algo.
 - Fatuidad: Es tener falta de razón o entendimiento, también puede ser considerado como una presunción, vanidad no fundada o ridiculez.
-- Diáspora: Es la dispersión de una etnia de su lugar de origen, tipo desplazar gente como en Colombia con el campesinado
+- Diáspora: Es la dispersión de una etnia de su lugar de origen, tipo desplazar gente como en Colombia con el campesinado.
 - Casquivana: 
 - Saudade: 
 - Heurística:
