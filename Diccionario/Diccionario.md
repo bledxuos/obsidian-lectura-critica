@@ -6,7 +6,7 @@
 - ==Juerga==: Hacer algo un poco extremo o divertido, como una ==diversión bulliciosa==.
 - ==Lacónica==: Algo ==breve, conciso y directo==.
 - ==Diatriba==: Es un ==discurso, escrito o debate exaltado== en contra de algo.
-- Fatuidad: Es tener falta de razón o entendimiento, también puede ser considerado como 
+- Fatuidad: Es tener falta de razón o entendimiento, también puede ser considerado como ujna p
 - Diáspora: 
 - Casquivana: 
 - Saudade: 
