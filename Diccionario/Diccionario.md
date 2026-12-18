@@ -9,8 +9,8 @@
 - Fatuidad: Es tener falta de razón o entendimiento, también puede ser considerado como una presunción, vanidad no fundada o ridiculez.
 - Diáspora: Es la dispersión de una etnia de su lugar de origen, tipo desplazar gente como en Colombia con el campesinado.
 - Casquivana: Es una mujer que tiene poca formalidad hacia los hombres, como las feministas extremistas.
-- Saudade: Es tener nostalgia por alg
-- Heurística:
+- Saudade: Es tener nostalgia por alguien o algo.
+- Heurística: 
 - Inexorable:
 - Magnánimo:
 - Aducción:
