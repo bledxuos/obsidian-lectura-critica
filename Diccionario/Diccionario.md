@@ -20,7 +20,7 @@
 - Axiología: Rama de la filosofía que se encarga de estudiar el valor de las cosas. 
 - Argüir: Es presentar una evidencia, prueba, razones o argumentos para poder sostener una afirmación o tesis con el fin de demostrar al espectador la validez de la idea. Para la lógica y retorica es darle coherencia y cohesión a las premisas para que se puedan conectar con las conclusiones.
 - Pueril: Se refiere a algo que esta vinculado a la puericia, donde la puericia es la vida entre la niñez y adolescencia. Bajo la misma relación, prácticamente es referirse a comportamientos infantiles, que si se menciona que una adulto lo tiene, se refieren a que tiene conductas infantiles.
-- Polisíndeton: Es una figura retorica donde se repite varias veces los nexos
+- Polisíndeton: Es una figura retorica donde se repite varias veces las conjunciones con el fin
 - Azurar: Es incitar, provocar o animar a que alguien haga algo, suelen ser mayormente para cosas malas...
 
 
