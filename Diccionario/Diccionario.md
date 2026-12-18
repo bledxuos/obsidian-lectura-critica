@@ -16,7 +16,7 @@
   3. Informática: Es dar una solución aproximada a problemas complejos, no se tiene en cuenta si es correcta la respuesta o no, la idea es que sea aproximada.
 - Inexorable: Es algo que no cede, no se puede convencer o que tenga compasión,
 - Magnánimo: Es una persona generosa, bondadosa, misericordiosa o de gran espíritu.
-- Aducción: Prácticamente es mostrar pruebas o justificaciones. Para la medicina es mover las extremidades a un plano horizontal, subiendolo
+- Aducción: Prácticamente es mostrar pruebas o justificaciones. Para la medicina es mover las extremidades a un plano horizontal, subiéndolo, quedando como en forma de T.
 - Axiología:
 - Argüir: Es presentar una evidencia, prueba, razones o argumentos para poder sostener una afirmación o tesis con el fin de demostrar al espectador la validez de la idea. Para la lógica y retorica es darle coherencia y cohesión a las premisas para que se puedan conectar con las conclusiones.
 - Pueril: 
