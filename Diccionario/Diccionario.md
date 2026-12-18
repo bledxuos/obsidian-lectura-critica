@@ -15,7 +15,7 @@
   2. Desde lo psicológico es el conjunto de reglas que pueden explicar los procesos de: toma de decisiones, creación de juicios y solución de problemas. Si estos procesos son complejos o no, se sigue explicando toda la información de dicho proceso. 
   3. Informática: Es dar una solución aproximada a problemas complejos, no se tiene en cuenta si es correcta la respuesta o no, la idea es que sea aproximada.
 - Inexorable: Es algo que no cede, no se puede convencer o que tenga compasión,
-- Magnánimo: Es una persona 
+- Magnánimo: Es una persona generosa, bondadosa
 - Aducción:
 - Axiología:
 - Argüir: Es presentar una evidencia, prueba, razones o argumentos para poder sostener una afirmación o tesis con el fin de demostrar al espectador la validez de la idea. Para la lógica y retorica es darle coherencia y cohesión a las premisas para que se puedan conectar con las conclusiones.
