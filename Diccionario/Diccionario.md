@@ -10,7 +10,7 @@
 - Diáspora: Es la dispersión de una etnia de su lugar de origen, tipo desplazar gente como en Colombia con el campesinado.
 - Casquivana: Es una mujer que tiene poca formalidad hacia los hombres, como las feministas extremistas.
 - Saudade: Es tener nostalgia por alguien o algo.
-- Heurística: 
+- Heurística: Esta tiene 3 
 - Inexorable:
 - Magnánimo:
 - Aducción:
